@@ -1,0 +1,376 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Sweet&Spicy Adda | Tumhara Apna Adda</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <a href="#" class="logo">Your Sweet&Spicy Adda</a>
+    <nav class="navbar">
+      <a href="#">Home</a>
+      <a href="#products">Menu</a>
+      <a href="#about">Our Story</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="icons">
+  <div id="menu-btn" class="fas fa-bars"></div>
+  <div id="search-btn" class="fas fa-search"></div>
+  <div id="cart-btn" class="fas fa-shopping-cart">
+    <span id="cart-count">0</span>
+  </div>
+  <div id="login-btn" class="fas fa-user"></div>
+</div>
+
+  </header>
+
+  <section class="home" id="home">
+    <div class="slides-container">
+      <div class="slide active">
+        <div class="content">
+          <span>Freshly Food Goodness</span>
+          <h3>Exclusive Deals up to 70% Off</h3>
+          <a href="#" class="btn">Order Now</a>
+        </div>
+        <div class="img">
+          <img src="cake.jpg" alt="Cake Image" width="400" height="250"/>
+          <img src="spicy.jpg" alt="spicy food" width="400" height="250"/>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="content">
+          <span>Design Your Own Cake</span>
+          <h3>Celebrate Your Way</h3>
+          <a href="#" class="btn">Customize</a>
+        </div>
+        <div class="img">
+          <img src="pandacustomized.jpg" alt="Customize Cake" width="400" height="250"/>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="content">
+          <span>Delivered With Care</span>
+          <h3>Same-Day Delivery Available</h3>
+          <a href="#" class="btn">Get Yours</a>
+        </div>
+        <div class="img">
+          <img src="delivery.jpg" alt="Delivery" width="400" height="250"/>
+        </div>
+      </div>
+    </div>
+    <div id="next-slide" class="fas fa-angle-right" onclick="nextSlide()"></div>
+    <div id="prev-slide" class="fas fa-angle-left" onclick="prevSlide()"></div>
+
+  </section>
+
+  <section class="banner-container">
+    <div class="banner">
+      <img src="velvet cake.jpg" alt="Velvet Cake" width="100"/>
+      <div class="content">
+        <span>Red Velvet</span>
+        <h3>Up to 40% Off</h3>
+        <a href="#" class="btn">Explore</a>
+      </div>
+    </div>
+
+    <div class="banner">
+      <img src="marble cake.jpg" alt="Marble Cake" width="100" />
+      <div class="content">
+        <span>Swirl Specials</span>
+        <h3>Get 30% Off</h3>
+        <a href="#" class="btn">Shop Now</a>
+      </div>
+    </div>
+
+    <div class="banner">
+      <img src="chocolatecake.jpg" alt="Chocolate Cake" width="100"/>
+      <div class="content">
+        <span>Choco Bliss</span>
+        <h3>Limited-Time Offer</h3>
+        <a href="#" class="btn">Order</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="heading">
+    <h1>SweetTooth Delights</h1>
+  </div>
+
+  <section class="category">
+    <h1 class="title">Explore <span>Varieties</span> <a href="#">See All >></a></h1>
+    <div class="box-container">
+      <a href="#" class="box"><img src="cupcake.jpg" alt="Cupcake" width="500" height="200"/><h3>Cupcakes</h3></a>
+      <a href="#" class="box"><img src="cookies.jpg" alt="Cookies" width="500" height="200"/><h3>Cookies</h3></a>
+      <a href="#" class="box"><img src="breads.jpg" alt="Bread" width="500" height="200"/><h3>Artisan Breads</h3></a>
+      <a href="#" class="box"><img src="chocolates.jpg" alt="Chocolate" width="500" height="200"/><h3>Dark Chocolate</h3></a>
+      <a href="#" class="box"><img src="wholesome-bakes.jpg" alt="Healthy" width="500" height="200"/><h3>Wholesome Bakes</h3></a>
+    </div>
+  </section>
+
+  <section class="products" id="products">
+    <h1 class="title">Our <span>Favorites</span> <a href="#">Browse All >></a></h1>
+    <div class="box-container">
+      <!-- Repeat product boxes with unique content -->
+      <div class="box">
+        <div class="icons">
+          <a href="#" class="fas fa-shopping-cart"></a>
+          <a href="#" class="fas fa-heart"></a>
+          <a href="#" class="fas fa-eye"></a>
+        </div>
+        <div class="img">
+          <img src="fruit cake.jpg" alt="Fruit Cake" width="450">
+        </div>
+        <div class="content">
+          <h3>Tropical Fruit Cake</h3>
+          <div class="price">$22</div>
+        </div>
+      </div>
+
+      <div class="box">
+        <div class="icons">
+          <a href="#" class="fas fa-shopping-cart"></a>
+          <a href="#" class="fas fa-heart"></a>
+          <a href="#" class="fas fa-eye"></a>
+        </div>
+        <div class="img">
+          <img src="chocolate cake2.jpg" alt="Chocolate Cake" width="450">
+        </div>
+        <div class="content">
+          <h3>Chocolate Cake</h3>
+          <div class="price">$50</div>
+        </div>
+    </div>
+
+    <div class="box">
+        <div class="icons">
+          <a href="#" class="fas fa-shopping-cart"></a>
+          <a href="#" class="fas fa-heart"></a>
+          <a href="#" class="fas fa-eye"></a>
+        </div>
+        <div class="img">
+          <img src="heart-shaped-red-velvet-cake.jpg" alt="Red Velvet" width="450">
+        </div>
+        <div class="content">
+          <h3>Special Red Velvet</h3>
+          <div class="price">$200</div>
+        </div>
+      </div>
+
+      <div class="box">
+        <div class="icons">
+          <a href="#" class="fas fa-shopping-cart"></a>
+          <a href="#" class="fas fa-heart"></a>
+          <a href="#" class="fas fa-eye"></a>
+        </div>
+        <div class="img">
+          <img src="pandacustomized.jpg" alt="Panda Cake" width="450">
+        </div>
+        <div class="content">
+          <h3>Panda Cake</h3>
+          <div class="price">$150</div>
+        </div>
+      </div>
+  </section>
+
+  <div class="heading">
+    <h1>Spicy Delights</h1>
+  </div>
+
+  <section class="category">
+    <h1 class="title">Explore <span>Varieties</span> <a href="#">See All >></a></h1>
+    <div class="box-container">
+      <a href="#" class="box"><img src="chowmein.jpg" alt="Chowmein" width="450" height="200"/><h3>Chowmein</h3></a>
+      <a href="#" class="box"><img src="momos.jpg" alt="Momos" width="450" height="200"/><h3>Momos</h3></a>
+      <a href="#" class="box"><img src="honey-chili.jpg" alt="Fries" width="450"height="200"/><h3>Fries</h3></a>
+      <a href="#" class="box"><img src="pasta.jpg" alt="Pasta" width="450" height="200"/><h3>Pasta</h3></a>
+      <a href="#" class="box"><img src="burger.jpg" alt="Burger" width="450" height="200"/><h3>Burger</h3></a>
+      <a href="#" class="box"><img src="veg-manchurian-3.jpg" alt="Machurian" width="450" height="200"/><h3>Manchurian</h3></a>
+      <a href="#" class="box"><img src="Vegetable-Spring-Rolls.jpg" alt="Spring Roll" width="450" height="200"/><h3>Spring Roll</h3></a>
+    </div>
+  </section>
+
+  <section class="spicy-products" id="spicy-products">
+    <h1 class="title">Our <span>Favorites</span> <a href="#">Browse All >></a></h1>
+    <div class="box-container">
+  
+    <div class="box">
+      <div class="icon">
+        <a href="#" class="fas fa-shopping-cart"></a>
+          <a href="#" class="fas fa-heart"></a>
+          <a href="#" class="fas fa-eye"></a> 
+      </div>
+
+      <img src="tandoori.jpg" alt="Tandoori" width="450" height="350">
+      <div class="content">
+        <h3>Tandoori Momos</h3>
+        <div class="price">$100</div>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="icon">
+        <a href="#" class="fas fa-shopping-cart"></a>
+          <a href="#" class="fas fa-heart"></a>
+          <a href="#" class="fas fa-eye"></a> 
+      </div>
+
+      <img src="red pasta.jpg" alt="Red Patsa" width="450" height="350">
+      <div class="content">
+        <h3>Red Pasta</h3>
+        <div class="price">$100</div>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="icon">
+        <a href="#" class="fas fa-shopping-cart"></a>
+          <a href="#" class="fas fa-heart"></a>
+          <a href="#" class="fas fa-eye"></a> 
+      </div>
+
+      <img src="white-sauce-pasta-1.jpg" alt="White Sauce" width="450" height="350">
+      <div class="content">
+        <h3>White Sauce</h3>
+        <div class="price">$120</div>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="icon">
+        <a href="#" class="fas fa-shopping-cart"></a>
+          <a href="#" class="fas fa-heart"></a>
+          <a href="#" class="fas fa-eye"></a> 
+      </div>
+
+      <img src="cheese-pizza.jpg" alt="Cheese Pizza" width="450" height="350">
+      <div class="content">
+        <h3>Classic Cheeze Pizza</h3>
+        <div class="price">$180</div>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="icon">
+        <a href="#" class="fas fa-shopping-cart"></a>
+          <a href="#" class="fas fa-heart"></a>
+          <a href="#" class="fas fa-eye"></a> 
+      </div>
+
+      <img src="Veg_grilled_cheese_sandwich.jpg" alt="Veg Grilled Sandwich" width="450" height="350">
+      <div class="content">
+        <h3>Veg Grilled Sandwich</h3>
+        <div class="price">$80</div>
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+
+  <div class="heading">
+    <h1>About Your Sweet&Spicy Adda</h1>
+  </div>
+
+  <section class="about" id="about">
+    <div class="img">
+      <img src="bakeryshop.jpg" alt="Bakery Shop" width="500" height="300"/>
+    </div>
+    <div class="content">
+      <h3>🍰🌶️ Sweet&Spicy Adda - Your Dessert & Spicy Haven</h3>
+      <p>At Sweet&Spicy Adda, tradition meets innovation to bring a burst of flavor to every bite. From luscious handcrafted cakes and pastries to fiery, flavorful dishes, we use only the finest locally sourced ingredients — made with passion and a whole lot of love.
+      Whether you're celebrating a special moment or simply craving something extraordinary, our signature creations and customized delights are baked fresh and made to impress.
+      Taste the joy. Feel the spice. Celebrate with Sweet&Spicy Adda.</p>
+      
+      <a href="#" class="btn">Learn More</a>
+    </div>
+  </section>
+
+  <div class="heading">
+    <h1>Connect With Us</h1>
+  </div>
+
+  <section class="contact" id="contact">
+    <div class="icons-container">
+      <div class="icons"><i class="fas fa-phone"></i><h3>Phone</h3><p>+91 9205065759</p></div>
+      <div class="icons"><i class="fas fa-envelope"></i><h3>Email</h3><p>heyy@sweet&spicyadda.in</p></div>
+      <div class="icons"><i class="fas fa-map-marker-alt"></i><h3>Location</h3><p>Faridabad, Haryana, India</p></div>
+    </div>
+
+    <div class="heading">
+      <h1>For Special Request</h1>
+      <h2>Contact Our Owner: Tanisha Singh🖤</h2>
+    </div>
+
+    <div class="row">
+      <form action="">
+        <h3>Send a Message</h3>
+        <div class="inputBox">
+          <input type="text" placeholder="Your Name" class="box" />
+          <input type="email" placeholder="Your Email" class="box" />
+        </div>
+        <div class="inputBox">
+          <input type="tel" placeholder="Your Phone" class="box" />
+          <input type="text" placeholder="Subject" class="box" />
+        </div>
+        <textarea placeholder="Your Message" rows="10" class="box"></textarea>
+        <input type="submit" value="Send Message" class="btn" />
+      </form>
+    </div>
+  </section>
+
+  <section class="footer">
+    <div class="box-container">
+      <div class="box">
+        <h3>Quick Links</h3>
+        <a href="#">Home</a>
+        <a href="#">Menu</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </div>
+
+      <div class="box">
+        <h3>Follow Us</h3>
+        <a href="#"><i class="fab fa-facebook-f"></i> Facebook</a>
+        <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+        <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+      </div>
+
+      <div class="box">
+        <h3>Newsletter</h3>
+        <p>Subscribe for Your Sweet&Spicy Adda deals!</p>
+        <form action="">
+          <input type="email" placeholder="Email Address" />
+          <input type="submit" value="Subscribe" class="btn" />
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="credit">© 2025 Your Sweet&Spicy Adda. All rights reserved.</section>  
+
+  <!-- Inside <body> just before </body> -->
+<div class="cart-overlay">
+  <div class="cart">
+    <h2>Your Cart 🛒</h2>
+    <div class="cart-items"></div>
+    <div class="cart-total">
+      <h3>Total: $<span id="cart-total">0</span></h3>
+    </div>
+    <button id="checkout-btn" class="btn">Checkout</button>
+    <button id="close-cart" class="btn">Close</button>
+  </div>
+</div>
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
